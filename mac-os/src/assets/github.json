@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Portfolio Website",
+    "description": "A responsive developer portfolio website built with React and modern UI components.",
+    "tags": ["React", "CSS", "JavaScript"],
+    "repolink": "https://github.com/topics/frontend-portfolio",
+    "demolink": "https://ahsanwith.github.io/portfolio1/"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+    "title": "Todo App",
+    "description": "Task management app with add, edit, delete and complete task features.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "repolink": "https://github.com/topics/todo-app",
+    "demolink": "https://tiagorahal.github.io/To-Do-List/"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "Weather Dashboard",
+    "description": "Live weather dashboard with API integration and city-based search.",
+    "tags": ["React", "API", "CSS"],
+    "repolink": "https://github.com/topics/weather-app",
+    "demolink": "https://weather-app-one-chi.vercel.app/"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "Developer Portfolio",
+    "description": "A personal portfolio showcasing projects, skills and contact information.",
+    "tags": ["Next.js", "React", "Tailwind"],
+    "repolink": "https://github.com/topics/web-developer-portfolio",
+    "demolink": "https://ikennaezef.github.io/portfolio/"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+    "title": "Productivity Dashboard",
+    "description": "Dashboard with pomodoro timer, quotes, planner and weather widgets.",
+    "tags": ["React", "Tailwind", "JavaScript"],
+    "repolink": "https://github.com/topics/productivity-dashboard",
+    "demolink": "https://productivity-dashboard-demo.netlify.app"
+  }
+]

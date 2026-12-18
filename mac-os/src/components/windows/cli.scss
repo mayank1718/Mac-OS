@@ -1,0 +1,17 @@
+.cli-window {
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  padding-bottom: 10rem;
+  background-color: rgb(30, 30, 30);
+
+  div[name="react-console-emulator"] {
+    height: 100%;
+    color: #d6deff;
+    background-color: transparent !important;
+    font-family:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono",
+      "Segoe UI Mono", monospace;
+    font-size: 13px;
+  }
+}

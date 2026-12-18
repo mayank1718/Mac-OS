@@ -7,7 +7,7 @@ A macOS-inspired desktop simulation built with React and Vite. It runs in the br
 ## Screenshots
 
 <p align="center">
-  <img src="./mac-os/screenshots/desktop.webp" alt="Mac OS desktop" width="100%">
+  <img src="c:\Users\mayan\OneDrive\Pictures\screenshot-2026-12-18-190643.png" alt="Mac OS desktop" width="100%">
 </p>
 
 <p align="center">
